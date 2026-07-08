@@ -614,7 +614,6 @@ void MainWindow::onSaveFile()
     const QString fileName = QFileInfo(m_codeEditor->currentFilePath()).fileName();
     statusBar()->showMessage(UI("status.saved").arg(fileName), 3000);
     updateStatusBar();
-    QMessageBox::information(this, UI("info.save_success"), UI("info.save_success_msg").arg(fileName));
 }
 void MainWindow::onSaveAsFile()
 {
@@ -622,7 +621,6 @@ void MainWindow::onSaveAsFile()
         const QString fileName = QFileInfo(m_codeEditor->currentFilePath()).fileName();
         statusBar()->showMessage(UI("status.saved").arg(fileName), 3000);
         updateStatusBar();
-        QMessageBox::information(this, UI("info.save_success"), UI("info.save_success_msg").arg(fileName));
     }
 }
 
@@ -795,12 +793,6 @@ void MainWindow::onRunFinished(int exitCode)
     statusBar()->showMessage(
         exitCode == 0 ? UI("status.run_done") : UI("status.run_error"),
         3000);
-
-    if (exitCode == 0) {
-        QMessageBox::information(this, UI("info.run_success"), UI("info.run_success_msg"));
-    } else {
-        QMessageBox::warning(this, UI("info.run_failed"), UI("info.run_failed_msg").arg(exitCode));
-    }
 }
 
 void MainWindow::onRunnerError(const QString &text)
