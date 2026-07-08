@@ -1,0 +1,31 @@
+EasyPythonIDE 使用说明
+======================
+
+1. 解压
+   将整个 EasyPythonIDE 文件夹解压到任意位置（如桌面）。
+   无需安装 Python，无需配置环境变量。
+
+2. 启动
+   双击 SCJdesign03_for_python_IDE.exe 打开 IDE。
+
+3. 打开项目
+   菜单「文件」→「打开项目」，选择 projects 文件夹；
+   或在左侧文件树中打开 projects 里的 hello.py。
+
+4. 运行代码
+   编辑 .py 文件后，按 F5 或点击工具栏「运行」。
+   运行结果在下方输出面板显示。
+
+5. 保存文件
+   Ctrl+S 保存；新文件请先「另存为」到 projects 目录。
+
+6. 目录说明
+   python/     内置 Python 解释器（请勿删除）
+   projects/   存放你的 Python 代码
+   config/     程序设置（首次运行自动创建）
+
+7. 常见问题
+   - 若提示找不到 Python：请确认 python 文件夹与 exe 在同一目录。
+   - AI 助手需在「设置」中填写 API Key（可选功能）。
+
+祝学习愉快！

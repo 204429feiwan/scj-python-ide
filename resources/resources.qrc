@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/new_file.svg</file>
+        <file>icons/save.svg</file>
+        <file>icons/open_file.svg</file>
+        <file>icons/open_folder.svg</file>
+        <file>icons/run.svg</file>
+        <file>icons/stop.svg</file>
+        <file>icons/debug_bug.svg</file>
+        <file>icons/tab_close.svg</file>
+        <file>styles/vscode_dark.qss</file>
+        <file>styles/vscode_light.qss</file>
+        <file>styles/vscode_kids_pink.qss</file>
+    </qresource>
+</RCC>

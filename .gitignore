@@ -1,0 +1,16 @@
+# 编译产物
+cmake-build-debug/
+cmake-build-release/
+dist/
+*.exe
+*.obj
+*.o
+
+# Python 嵌入式运行时（体积大，不应提交）
+python/
+runtime/python-*.zip
+
+# IDE
+.idea/
+.vscode/
+*.user
